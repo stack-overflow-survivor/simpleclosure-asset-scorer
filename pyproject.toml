@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simpleclosure-asset-scorer"
+version = "0.1.0"
+description = "Scores codebase and workspace assets for quality risk and buyer readiness"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+simpleclosure-asset-scorer = "simpleclosure_asset_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["simpleclosure_asset_scorer*"]

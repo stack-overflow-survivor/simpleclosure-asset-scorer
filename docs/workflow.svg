@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="240" viewBox="0 0 980 240" role="img" aria-label="Asset scoring workflow">
+  <rect width="980" height="240" fill="#0d1117"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#58a6ff"/>
+    </marker>
+  </defs>
+  <g font-family="monospace" font-size="15" fill="#e6edf3" text-anchor="middle">
+    <rect x="20" y="85" width="180" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/>
+    <text x="110" y="115">Ingest Export</text>
+    <text x="110" y="138" font-size="12" fill="#8b949e">files prs issues chat</text>
+    <rect x="270" y="85" width="200" height="70" rx="10" fill="#161b22" stroke="#3fb950"/>
+    <text x="370" y="115">Scan And Score</text>
+    <text x="370" y="138" font-size="12" fill="#8b949e">risk quality linkage</text>
+    <polygon points="600,70 680,120 600,170 520,120" fill="#161b22" stroke="#d29922"/>
+    <text x="600" y="115">Buyer</text>
+    <text x="600" y="136">Ready?</text>
+    <rect x="760" y="30" width="200" height="60" rx="10" fill="#161b22" stroke="#3fb950"/>
+    <text x="860" y="55">Package Manifest</text>
+    <text x="860" y="76" font-size="12" fill="#8b949e">hashes exclusions price</text>
+    <rect x="760" y="150" width="200" height="60" rx="10" fill="#161b22" stroke="#f85149"/>
+    <text x="860" y="175">Review Or Block</text>
+    <text x="860" y="196" font-size="12" fill="#8b949e">counts and paths only</text>
+  </g>
+  <g stroke="#58a6ff" stroke-width="2" fill="none">
+    <line x1="200" y1="120" x2="264" y2="120" marker-end="url(#arrow)"/>
+    <line x1="470" y1="120" x2="514" y2="120" marker-end="url(#arrow)"/>
+    <path d="M 680 105 L 754 62" marker-end="url(#arrow)"/>
+    <path d="M 680 135 L 754 178" marker-end="url(#arrow)"/>
+  </g>
+  <circle r="6" fill="#58a6ff">
+    <animateMotion dur="3s" repeatCount="indefinite" path="M 110 120 L 370 120 L 600 120 L 860 60"/>
+  </circle>
+  <circle r="6" fill="#f85149">
+    <animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M 110 120 L 370 120 L 600 120 L 860 180"/>
+  </circle>
+</svg>

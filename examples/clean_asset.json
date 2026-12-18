@@ -1,0 +1,333 @@
+{
+  "name": "synthetic clean asset 7",
+  "files": [
+    {
+      "path": "src/pricing_0.py",
+      "content": "\"\"\"Module handling pricing work for the sample product.\"\"\"\n\ndef run_pricing_0(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    return step_8\n"
+    },
+    {
+      "path": "src/auth_1.py",
+      "content": "\"\"\"Module handling auth work for the sample product.\"\"\"\n\ndef run_auth_1(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    return step_12\n"
+    },
+    {
+      "path": "src/alerts_2.py",
+      "content": "\"\"\"Module handling alerts work for the sample product.\"\"\"\n\ndef run_alerts_2(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    step_13 = value + 13\n    step_14 = value + 14\n    step_15 = value + 15\n    step_16 = value + 16\n    return step_16\n"
+    },
+    {
+      "path": "src/scheduler_3.py",
+      "content": "\"\"\"Module handling scheduler work for the sample product.\"\"\"\n\ndef run_scheduler_3(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    return step_7\n"
+    },
+    {
+      "path": "src/billing_4.py",
+      "content": "\"\"\"Module handling billing work for the sample product.\"\"\"\n\ndef run_billing_4(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    step_13 = value + 13\n    step_14 = value + 14\n    step_15 = value + 15\n    step_16 = value + 16\n    step_17 = value + 17\n    step_18 = value + 18\n    step_19 = value + 19\n    step_20 = value + 20\n    step_21 = value + 21\n    return step_21\n"
+    },
+    {
+      "path": "src/importer_5.py",
+      "content": "\"\"\"Module handling importer work for the sample product.\"\"\"\n\ndef run_importer_5(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    step_13 = value + 13\n    step_14 = value + 14\n    step_15 = value + 15\n    return step_15\n"
+    },
+    {
+      "path": "src/pricing_6.py",
+      "content": "\"\"\"Module handling pricing work for the sample product.\"\"\"\n\ndef run_pricing_6(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    return step_10\n"
+    },
+    {
+      "path": "tests/test_pricing_0.py",
+      "content": "import unittest\n\nclass TestPricing0(unittest.TestCase):\n    def test_run(self):\n        self.assertTrue(0 >= 0)\n        self.assertTrue(1 >= 0)\n        self.assertTrue(2 >= 0)\n        self.assertTrue(3 >= 0)\n        self.assertTrue(4 >= 0)\n        self.assertTrue(5 >= 0)\n"
+    },
+    {
+      "path": "tests/test_auth_1.py",
+      "content": "import unittest\n\nclass TestAuth1(unittest.TestCase):\n    def test_run(self):\n        self.assertTrue(0 >= 0)\n        self.assertTrue(1 >= 0)\n        self.assertTrue(2 >= 0)\n        self.assertTrue(3 >= 0)\n        self.assertTrue(4 >= 0)\n        self.assertTrue(5 >= 0)\n        self.assertTrue(6 >= 0)\n        self.assertTrue(7 >= 0)\n        self.assertTrue(8 >= 0)\n"
+    },
+    {
+      "path": "tests/test_alerts_2.py",
+      "content": "import unittest\n\nclass TestAlerts2(unittest.TestCase):\n    def test_run(self):\n        self.assertTrue(0 >= 0)\n        self.assertTrue(1 >= 0)\n        self.assertTrue(2 >= 0)\n        self.assertTrue(3 >= 0)\n        self.assertTrue(4 >= 0)\n        self.assertTrue(5 >= 0)\n        self.assertTrue(6 >= 0)\n        self.assertTrue(7 >= 0)\n        self.assertTrue(8 >= 0)\n"
+    },
+    {
+      "path": "README.md",
+      "content": "# Sample Product\n\nSynthetic export for scoring.\n"
+    },
+    {
+      "path": "docs/guide.md",
+      "content": "# Guide\n\nHow the sample product runs.\n"
+    },
+    {
+      "path": "LICENSE",
+      "content": "MIT License\n\nPermission is granted.\n"
+    },
+    {
+      "path": "src/settings.py",
+      "content": "\"\"\"Settings with safe placeholders.\"\"\"\n\ntoken_count = 42\npassword_hint = \"choose a strong password\"\napi_key = \"changeme1234\"\nsupport_contact = \"noreply@example.com\"\nversion = \"2.4.1\"\n"
+    }
+  ],
+  "commits": [
+    {
+      "id": "c0000",
+      "message": "commit 0"
+    },
+    {
+      "id": "c0001",
+      "message": "commit 1"
+    },
+    {
+      "id": "c0002",
+      "message": "commit 2"
+    },
+    {
+      "id": "c0003",
+      "message": "commit 3"
+    },
+    {
+      "id": "c0004",
+      "message": "commit 4"
+    },
+    {
+      "id": "c0005",
+      "message": "commit 5"
+    },
+    {
+      "id": "c0006",
+      "message": "commit 6"
+    },
+    {
+      "id": "c0007",
+      "message": "commit 7"
+    },
+    {
+      "id": "c0008",
+      "message": "commit 8"
+    },
+    {
+      "id": "c0009",
+      "message": "commit 9"
+    },
+    {
+      "id": "c0010",
+      "message": "commit 10"
+    },
+    {
+      "id": "c0011",
+      "message": "commit 11"
+    },
+    {
+      "id": "c0012",
+      "message": "commit 12"
+    },
+    {
+      "id": "c0013",
+      "message": "commit 13"
+    },
+    {
+      "id": "c0014",
+      "message": "commit 14"
+    },
+    {
+      "id": "c0015",
+      "message": "commit 15"
+    },
+    {
+      "id": "c0016",
+      "message": "commit 16"
+    },
+    {
+      "id": "c0017",
+      "message": "commit 17"
+    },
+    {
+      "id": "c0018",
+      "message": "commit 18"
+    },
+    {
+      "id": "c0019",
+      "message": "commit 19"
+    },
+    {
+      "id": "c0020",
+      "message": "commit 20"
+    },
+    {
+      "id": "c0021",
+      "message": "commit 21"
+    },
+    {
+      "id": "c0022",
+      "message": "commit 22"
+    },
+    {
+      "id": "c0023",
+      "message": "commit 23"
+    },
+    {
+      "id": "c0024",
+      "message": "commit 24"
+    },
+    {
+      "id": "c0025",
+      "message": "commit 25"
+    },
+    {
+      "id": "c0026",
+      "message": "commit 26"
+    }
+  ],
+  "pull_requests": [
+    {
+      "id": 100,
+      "title": "Change 0",
+      "body": "Fixes #1 with tests.",
+      "merged": true,
+      "linked_issues": [
+        1
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Change 1",
+      "body": "Fixes #2 with tests.",
+      "merged": true,
+      "linked_issues": [
+        2
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Change 2",
+      "body": "Fixes #3 with tests.",
+      "merged": true,
+      "linked_issues": [
+        3
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Change 3",
+      "body": "Fixes #4 with tests.",
+      "merged": true,
+      "linked_issues": [
+        4
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Change 4",
+      "body": "Fixes #5 with tests.",
+      "merged": true,
+      "linked_issues": [
+        5
+      ]
+    },
+    {
+      "id": 105,
+      "title": "Change 5",
+      "body": "Fixes #1 with tests.",
+      "merged": true,
+      "linked_issues": [
+        1
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": 1,
+      "title": "Issue 1",
+      "body": "Synthetic issue body.",
+      "state": "closed"
+    },
+    {
+      "id": 2,
+      "title": "Issue 2",
+      "body": "Synthetic issue body.",
+      "state": "closed"
+    },
+    {
+      "id": 3,
+      "title": "Issue 3",
+      "body": "Synthetic issue body.",
+      "state": "closed"
+    },
+    {
+      "id": 4,
+      "title": "Issue 4",
+      "body": "Synthetic issue body.",
+      "state": "closed"
+    },
+    {
+      "id": 5,
+      "title": "Issue 5",
+      "body": "Synthetic issue body.",
+      "state": "closed"
+    }
+  ],
+  "messages": [
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 0"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 1"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 2"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 3"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 4"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 5"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 6"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 7"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 8"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 9"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 10"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 11"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 12"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 13"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 14"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 15"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 16"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 17"
+    }
+  ]
+}

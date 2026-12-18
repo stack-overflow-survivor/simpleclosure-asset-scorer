@@ -1,0 +1,17 @@
+{
+  "min_source_files": 4,
+  "required_languages": [
+    "Python"
+  ],
+  "min_test_ratio": 0.25,
+  "min_doc_coverage": 0.5,
+  "require_license": true,
+  "blocked_licenses": [
+    "GPL",
+    "AGPL"
+  ],
+  "min_pull_requests": 3,
+  "min_linkage_ratio": 0.5,
+  "max_secret_count": 0,
+  "max_pii_count": 0
+}

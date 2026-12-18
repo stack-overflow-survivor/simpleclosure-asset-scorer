@@ -1,0 +1,208 @@
+{
+  "name": "synthetic risky asset 8",
+  "files": [
+    {
+      "path": "src/reports_0.py",
+      "content": "\"\"\"Module handling reports work for the sample product.\"\"\"\n\ndef run_reports_0(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    step_13 = value + 13\n    step_14 = value + 14\n    step_15 = value + 15\n    step_16 = value + 16\n    step_17 = value + 17\n    step_18 = value + 18\n    step_19 = value + 19\n    return step_19\n"
+    },
+    {
+      "path": "src/pricing_1.py",
+      "content": "\ndef run_pricing_1(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    return step_10\n"
+    },
+    {
+      "path": "src/alerts_2.py",
+      "content": "\ndef run_alerts_2(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    return step_7\n"
+    },
+    {
+      "path": "src/search_3.py",
+      "content": "\ndef run_search_3(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    step_13 = value + 13\n    step_14 = value + 14\n    return step_14\n"
+    },
+    {
+      "path": "tests/test_reports_0.py",
+      "content": "import unittest\n\nclass TestReports0(unittest.TestCase):\n    def test_run(self):\n        self.assertTrue(0 >= 0)\n        self.assertTrue(1 >= 0)\n        self.assertTrue(2 >= 0)\n        self.assertTrue(3 >= 0)\n        self.assertTrue(4 >= 0)\n        self.assertTrue(5 >= 0)\n        self.assertTrue(6 >= 0)\n        self.assertTrue(7 >= 0)\n        self.assertTrue(8 >= 0)\n"
+    },
+    {
+      "path": "README.md",
+      "content": "# Sample Product\n\nSynthetic export for scoring.\n"
+    },
+    {
+      "path": "docs/guide.md",
+      "content": "# Guide\n\nHow the sample product runs.\n"
+    },
+    {
+      "path": "LICENSE",
+      "content": "GNU GENERAL PUBLIC LICENSE\nGPL terms apply.\n"
+    },
+    {
+      "path": "src/settings.py",
+      "content": "\"\"\"Settings with safe placeholders.\"\"\"\n\ntoken_count = 42\npassword_hint = \"choose a strong password\"\napi_key = \"changeme1234\"\nsupport_contact = \"noreply@example.com\"\nversion = \"2.4.1\"\n"
+    },
+    {
+      "path": "src/config_0.py",
+      "content": "api_token = \"SYNTHETIC_TOKEN_VALUE_0080\"\n"
+    },
+    {
+      "path": "src/config_1.py",
+      "content": "api_token = \"SYNTHETIC_TOKEN_VALUE_0081\"\n"
+    },
+    {
+      "path": "src/copy_0.py",
+      "content": "\"\"\"Module handling reports work for the sample product.\"\"\"\n\ndef run_reports_0(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    step_13 = value + 13\n    step_14 = value + 14\n    step_15 = value + 15\n    step_16 = value + 16\n    step_17 = value + 17\n    step_18 = value + 18\n    step_19 = value + 19\n    return step_19\n"
+    },
+    {
+      "path": "vendor/lib_0.py",
+      "content": "\ndef run_vendor_0(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    step_13 = value + 13\n    step_14 = value + 14\n    step_15 = value + 15\n    step_16 = value + 16\n    step_17 = value + 17\n    step_18 = value + 18\n    step_19 = value + 19\n    step_20 = value + 20\n    step_21 = value + 21\n    step_22 = value + 22\n    step_23 = value + 23\n    step_24 = value + 24\n    step_25 = value + 25\n    step_26 = value + 26\n    step_27 = value + 27\n    step_28 = value + 28\n    step_29 = value + 29\n    step_30 = value + 30\n    step_31 = value + 31\n    step_32 = value + 32\n    step_33 = value + 33\n    step_34 = value + 34\n    step_35 = value + 35\n    step_36 = value + 36\n    return step_36\n"
+    },
+    {
+      "path": "src/generated_client_pb2.py",
+      "content": "\ndef run_generated_0(value):\n    step_0 = value + 0\n    step_1 = value + 1\n    step_2 = value + 2\n    step_3 = value + 3\n    step_4 = value + 4\n    step_5 = value + 5\n    step_6 = value + 6\n    step_7 = value + 7\n    step_8 = value + 8\n    step_9 = value + 9\n    step_10 = value + 10\n    step_11 = value + 11\n    step_12 = value + 12\n    step_13 = value + 13\n    step_14 = value + 14\n    step_15 = value + 15\n    step_16 = value + 16\n    step_17 = value + 17\n    step_18 = value + 18\n    step_19 = value + 19\n    step_20 = value + 20\n    step_21 = value + 21\n    step_22 = value + 22\n    step_23 = value + 23\n    step_24 = value + 24\n    step_25 = value + 25\n    step_26 = value + 26\n    step_27 = value + 27\n    step_28 = value + 28\n    step_29 = value + 29\n    return step_29\n"
+    }
+  ],
+  "commits": [
+    {
+      "id": "c0000",
+      "message": "commit 0"
+    },
+    {
+      "id": "c0001",
+      "message": "commit 1"
+    },
+    {
+      "id": "c0002",
+      "message": "commit 2"
+    },
+    {
+      "id": "c0003",
+      "message": "commit 3"
+    },
+    {
+      "id": "c0004",
+      "message": "commit 4"
+    },
+    {
+      "id": "c0005",
+      "message": "commit 5"
+    },
+    {
+      "id": "c0006",
+      "message": "commit 6"
+    },
+    {
+      "id": "c0007",
+      "message": "commit 7"
+    },
+    {
+      "id": "c0008",
+      "message": "commit 8"
+    }
+  ],
+  "pull_requests": [
+    {
+      "id": 100,
+      "title": "Change 0",
+      "body": "Small cleanup with no reference.",
+      "merged": true,
+      "linked_issues": []
+    },
+    {
+      "id": 101,
+      "title": "Change 1",
+      "body": "Small cleanup with no reference.",
+      "merged": true,
+      "linked_issues": []
+    },
+    {
+      "id": 102,
+      "title": "Change 2",
+      "body": "Small cleanup with no reference.",
+      "merged": true,
+      "linked_issues": []
+    },
+    {
+      "id": 103,
+      "title": "Change 3",
+      "body": "Small cleanup with no reference.",
+      "merged": true,
+      "linked_issues": []
+    },
+    {
+      "id": 104,
+      "title": "Change 4",
+      "body": "Fixes #5 with tests.",
+      "merged": true,
+      "linked_issues": [
+        5
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": 1,
+      "title": "Issue 1",
+      "body": "Synthetic issue body.",
+      "state": "open"
+    },
+    {
+      "id": 2,
+      "title": "Issue 2",
+      "body": "Synthetic issue body.",
+      "state": "open"
+    },
+    {
+      "id": 3,
+      "title": "Issue 3",
+      "body": "Synthetic issue body.",
+      "state": "open"
+    },
+    {
+      "id": 4,
+      "title": "Issue 4",
+      "body": "Synthetic issue body.",
+      "state": "open"
+    },
+    {
+      "id": 5,
+      "title": "Issue 5",
+      "body": "Synthetic issue body.",
+      "state": "open"
+    },
+    {
+      "id": 6,
+      "title": "Issue 6",
+      "body": "Synthetic issue body.",
+      "state": "open"
+    },
+    {
+      "id": 7,
+      "title": "Issue 7",
+      "body": "Synthetic issue body.",
+      "state": "open"
+    }
+  ],
+  "messages": [
+    {
+      "channel": "ops-0",
+      "text": "call 555-010-1000 about the export"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 0"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 1"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 2"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 3"
+    },
+    {
+      "channel": "general",
+      "text": "synthetic workspace note 4"
+    }
+  ]
+}

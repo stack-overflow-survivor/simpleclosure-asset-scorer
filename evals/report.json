@@ -1,0 +1,22 @@
+{
+  "assets": 48,
+  "clean_assets": 24,
+  "data": "synthetic assets with planted secrets PII duplicates and missing tests",
+  "detection_false_negative": 0,
+  "detection_false_positive": 0,
+  "detection_precision": 1.0,
+  "detection_recall": 1.0,
+  "detection_true_positive": 109,
+  "latency_ms_per_asset": 1.033,
+  "lines_baseline_accuracy": 0.1042,
+  "mean_clean_raw_lines": 197.4,
+  "mean_clean_readiness": 95.66,
+  "mean_risky_raw_lines": 259.8,
+  "mean_risky_readiness": 8.51,
+  "median_lines_threshold": 224.0,
+  "planted_findings": 109,
+  "readiness_separation": 87.15,
+  "risky_assets": 24,
+  "scorer_decision_accuracy": 1.0,
+  "total_seconds": 0.05
+}
