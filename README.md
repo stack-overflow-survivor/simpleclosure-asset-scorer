@@ -2,7 +2,9 @@
 
 Scores codebase and workspace assets for quality, risk, and buyer readiness before a package is priced or delivered.
 
-![Animated workflow showing ingestion, scanning and scoring, a buyer readiness decision, and package manifest or review output](docs/workflow.svg)
+## Visual Demo
+
+![Animated workflow from codebase and workspace asset to buyer readiness score](docs/demo.gif)
 
 ## Problem And Use Case
 
